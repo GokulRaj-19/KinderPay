@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --brand: #0565FF;
+    --brand-hover: #0050D4;
+    --brand-light: #EFF6FF;
+    --brand-soft: #DBEAFE;
+  }
+
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'DM Sans', 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.015em;
+  }
+
+  body {
+    @apply bg-[#F7F9FC] text-slate-700;
+  }
+
+  /* Tabular nums for all monetary / numeric contexts */
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@layer components {
+  /* ── Brand Button ───────────────────────────────────────── */
+  .btn-brand {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#0565FF] text-white text-sm font-semibold
+           hover:bg-[#0050D4] active:scale-95 transition-all duration-150 shadow-sm;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-slate-200 bg-white text-sm font-medium
+           text-slate-700 hover:bg-slate-50 active:scale-95 transition-all duration-150 shadow-sm;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-sm font-medium
+           text-slate-600 hover:bg-slate-100 active:scale-95 transition-all duration-150;
+  }
+
+  /* ── Card ───────────────────────────────────────────────── */
+  .card {
+    @apply bg-white rounded-xl border border-slate-200/80 shadow-sm;
+  }
+
+  /* ── Form input ─────────────────────────────────────────── */
+  .input {
+    @apply w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm
+           text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2
+           focus:ring-[#0565FF]/25 focus:border-[#0565FF] transition;
+  }
+
+  /* ── Select ─────────────────────────────────────────────── */
+  .select {
+    @apply input appearance-none pr-8 cursor-pointer;
+  }
+
+  /* ── Sidebar nav link ───────────────────────────────────── */
+  .nav-link {
+    @apply flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium
+           text-slate-600 hover:bg-[#EFF6FF] hover:text-[#0565FF] transition-all duration-150;
+  }
+
+  .nav-link.active {
+    @apply bg-[#DBEAFE] text-[#0565FF] font-semibold;
+  }
+
+  /* ── Table styles ───────────────────────────────────────── */
+  .table-header {
+    @apply text-xs font-semibold text-slate-500 uppercase tracking-wide;
+  }
+
+  .table-cell {
+    @apply text-sm text-slate-700 py-3 px-4;
+  }
+
+  .table-row {
+    @apply border-b border-gray-100 hover:bg-gray-50/50 transition-colors;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: #E5E7EB transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: #E5E7EB;
+    border-radius: 999px;
+  }
+}
