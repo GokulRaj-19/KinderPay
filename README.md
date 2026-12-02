@@ -1,4 +1,4 @@
-# KinderPay — Enterprise Fee Management Platform
+# Notifi-Reminder-System — Enterprise Fee Management Platform
 
 A full-stack kindergarten & school fee management portal featuring a dynamic executive dashboard, class & student roster management, defaulter tracking, payment ledger with installment views, automated multi-channel reminders (WhatsApp, SMS, Email), and PDF report generation.
 
